@@ -4,6 +4,8 @@
 # .tfstate files
 *.tfstate
 *.tfstate.*
+*.tfplan
+backend.hcl
 
 # Crash log files
 crash.log
